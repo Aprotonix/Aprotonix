@@ -1,15 +1,15 @@
-Hi, I'm @Aprontonix a french solo developper
+Hi, I'm @Aprontonix
 
 
 ## Coding
 
-I mainly program in Python.
-
-I also master several programming languages: 
+I master several programming languages: 
+ - Python
  - HTML -> https://aprotonix.github.io/PresentationPage/
  - CSS
  - JS
  - C++
+ - C
  - Scratch (♾️) 
  - Arduino (C++)
  - MCFunction (✨) -> https://www.planetminecraft.com/member/aprotonix/
@@ -18,8 +18,8 @@ I also master several programming languages:
    
 And I have some basis in these languages :
 - Assembly
-- Java
-- PHP
+- Java (Minecraft :https://www.planetminecraft.com/project/raise-to-the-sky-v3-mini-game-map-1-21-8/)
+- PHP 
 - Batch
 - Bash
 - Vbs
@@ -28,6 +28,7 @@ And I have some basis in these languages :
 ## Contact
 You can contact me via :
  - Mail : aprotonix@gmail.com
+ - Instagram : aprotonix 
 
 
 [Click here to gain aura](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
